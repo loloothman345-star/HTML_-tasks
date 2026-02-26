@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="get">
+    <div>
+    <input type="hidden"  value="b92f1fc2fce391ad7af633723afd3055" name="token">
+    </div>
+    <br>
+    <div>
+    <label>Email</label>
+    <input type="email" value="o@o.com" name="email" readonly >
+    </div>
+    <br>
+    <div>
+    <label>Username</label>
+    <input type="text" name="username" minlength="5" maxlength="20" required autofocus>
+    </div> <br>
+    
+    <div>
+        Skills <br>
+        <input type="checkbox" id="s1" name="skills" value="problem solving" checked >
+        <label for="s1">Problem Solving</label>
+        <input type="checkbox" id="s2" name="skills" value="logical thinking" >
+        <label for="s2">Logical Thinking</label>
+        <input type="checkbox" id="s3" name="skills" value="advanced search" >
+        <label for="s3">Advanced Search</label>
+        <input type="checkbox" id="s4" name="skills" value="analysis" >
+        <label for="s4">Analysis</label>
+        <input type="checkbox" id="s5" name="skills" value="planning" >
+        <label for="s5">Planning</label>
+    
+    </div> <br>
+    
+        Job
+        <div>
+        <input type="radio" id="j1" value="front-end developer" name="job" >
+        <label for="j1">Front-End Developer</label>
+        <input type="radio" id="j2" value="back-end developer" name="job">
+        <label for="j2">Back-End Developer</label>
+        <input type="radio" id="j3" value="business analyst" name="job" >
+        <label for="j3">Business Analyst</label>
+        <input type="radio" id="j4" value="project manager" checked name="job" >
+        <label for="j4">Project Manager</label>
+        <input type="radio" id="j5" value="Scrum Master" name="job" >
+        <label for="j5">Scrum Master</label>
+         
+         </div> <br>
+    
+        <div>
+            <label>Choose Book:</label>
+            <select name="book" >
+                <optgroup label="PHP" name="php version">
+                    <option value="option1">v5.0</option>
+                    <option value="option2">v7.0</option>
+                    <option value="option3">v8.0</option>
+                </optgroup>
+                <optgroup label="Python" name="python version">
+                    <option value="option4">v2.0</option>
+                    <option value="option5">v3.0</option>
+                    <option value="option6">v3.9</option>
+                </optgroup>
+            </select>
+        </div> <br> <hr>
+        <div>
+            <textarea cols="30" rows="10" placeholder=" Write Here Why You Want To Learn Programming"></textarea>
+        </div> <br>
+    <input type="reset" value="Empty">
+    <input type="submit" value="Send">
+    </form>
+</body>
+</html>
